@@ -1,0 +1,270 @@
+{
+  "projectType": "framework",
+  "projectName": "LangChain 中文文档",
+  "projectDescription": "LangChain、LangGraph 和 Deep Agents 框架以及 LangSmith 平台的中文文档",
+  "theme": "aspen",
+  "primaryColor": "#161F34",
+  "lightColor": "#7FC8FF",
+  "darkColor": "#006DDD",
+  "navigation": {
+    "products": [
+      {
+        "product": "首页",
+        "icon": "home",
+        "pages": ["index"]
+      },
+      {
+        "product": "构建智能体",
+        "icon": "/images/brand/langchain-icon.png",
+        "description": "使用组件构建智能体",
+        "dropdowns": [
+          {
+            "dropdown": "Python",
+            "icon": {
+              "name": "brand-python",
+              "style": "regular"
+            },
+            "tabs": [
+              {
+                "tab": "Deep Agents",
+                "groups": [
+                  {
+                    "group": "开始使用",
+                    "pages": [
+                      "oss/python/deepagents/overview",
+                      "oss/python/deepagents/quickstart",
+                      "oss/python/deepagents/customization"
+                    ]
+                  },
+                  {
+                    "group": "核心能力",
+                    "pages": [
+                      "oss/python/deepagents/harness",
+                      "oss/python/deepagents/backends",
+                      "oss/python/deepagents/subagents",
+                      "oss/python/deepagents/human-in-the-loop",
+                      "oss/python/deepagents/long-term-memory"
+                    ]
+                  }
+                ]
+              },
+              {
+                "tab": "LangChain",
+                "groups": [
+                  {
+                    "group": "开始使用",
+                    "pages": [
+                      "oss/python/langchain/overview",
+                      "oss/python/langchain/install",
+                      "oss/python/langchain/quickstart"
+                    ]
+                  },
+                  {
+                    "group": "核心组件",
+                    "pages": [
+                      "oss/python/langchain/agents",
+                      "oss/python/langchain/models",
+                      "oss/python/langchain/tools",
+                      "oss/python/langchain/short-term-memory"
+                    ]
+                  },
+                  {
+                    "group": "高级用法",
+                    "pages": [
+                      "oss/python/langchain/guardrails",
+                      "oss/python/langchain/runtime",
+                      "oss/python/langchain/multi-agent/index"
+                    ]
+                  }
+                ]
+              },
+              {
+                "tab": "LangGraph",
+                "groups": [
+                  {
+                    "group": "开始使用",
+                    "pages": [
+                      "oss/python/langgraph/overview",
+                      "oss/python/langgraph/install",
+                      "oss/python/langgraph/quickstart"
+                    ]
+                  },
+                  {
+                    "group": "核心能力",
+                    "pages": [
+                      "oss/python/langgraph/persistence",
+                      "oss/python/langgraph/streaming",
+                      "oss/python/langgraph/interrupts",
+                      "oss/python/langgraph/add-memory"
+                    ]
+                  }
+                ]
+              },
+              {
+                "tab": "集成",
+                "groups": [
+                  {
+                    "group": "集成",
+                    "pages": [
+                      "oss/python/integrations/providers/overview",
+                      "oss/python/integrations/chat/index",
+                      "oss/python/integrations/tools/index"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "dropdown": "TypeScript",
+            "icon": {
+              "name": "brand-typescript",
+              "style": "regular"
+            },
+            "tabs": [
+              {
+                "tab": "Deep Agents",
+                "groups": [
+                  {
+                    "group": "开始使用",
+                    "pages": [
+                      "oss/javascript/deepagents/overview",
+                      "oss/javascript/deepagents/quickstart"
+                    ]
+                  }
+                ]
+              },
+              {
+                "tab": "LangChain",
+                "groups": [
+                  {
+                    "group": "开始使用",
+                    "pages": [
+                      "oss/javascript/langchain/overview",
+                      "oss/javascript/langchain/install",
+                      "oss/javascript/langchain/quickstart"
+                    ]
+                  }
+                ]
+              },
+              {
+                "tab": "LangGraph",
+                "groups": [
+                  {
+                    "group": "开始使用",
+                    "pages": [
+                      "oss/javascript/langgraph/overview",
+                      "oss/javascript/langgraph/install",
+                      "oss/javascript/langgraph/quickstart"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "product": "LangSmith",
+        "icon": "/images/brand/observability-icon-dark.png",
+        "description": "LLM 可观测性、评估和部署",
+        "tabs": [
+          {
+            "tab": "开始使用",
+            "groups": [
+              {
+                "group": "开始使用",
+                "pages": [
+                  "langsmith/home",
+                  "langsmith/create-account-api-key",
+                  "langsmith/pricing-plans"
+                ]
+              },
+              {
+                "group": "账户管理",
+                "pages": [
+                  "langsmith/administration-overview",
+                  "langsmith/user-management",
+                  "langsmith/billing"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "可观测性",
+            "groups": [
+              {
+                "group": "可观测性",
+                "pages": [
+                  "langsmith/observability",
+                  "langsmith/observability-quickstart",
+                  "langsmith/observability-concepts"
+                ]
+              },
+              {
+                "group": "跟踪设置",
+                "pages": [
+                  "langsmith/integrations",
+                  "langsmith/trace-with-langchain",
+                  "langsmith/trace-with-langgraph"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "评估",
+            "groups": [
+              {
+                "group": "评估",
+                "pages": [
+                  "langsmith/evaluation",
+                  "langsmith/evaluation-quickstart",
+                  "langsmith/evaluation-concepts"
+                ]
+              },
+              {
+                "group": "数据集",
+                "pages": [
+                  "langsmith/manage-datasets-in-application",
+                  "langsmith/manage-datasets-programmatically"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "提示工程",
+            "groups": [
+              {
+                "group": "提示工程",
+                "pages": [
+                  "langsmith/prompt-engineering",
+                  "langsmith/prompt-engineering-quickstart",
+                  "langsmith/create-a-prompt"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Deep Agents SDK - 构建能够规划、使用子代理的智能体",
+    "LangChain - 自定义代理的构建模块和集成",
+    "LangGraph - 低层级代理编排框架和运行时",
+    "LangSmith - LLM 可观测性、评估和部署平台",
+    "多语言支持 - Python 和 TypeScript 实现",
+    "Agent Builder - 无代码创建 AI 代理",
+    "丰富的集成生态 - 支持 OpenAI、Anthropic、Google 等主流 LLM 提供商"
+  ],
+  "publicApiSurface": [
+    "create_deep_agent() - 创建 deep agent 实例",
+    "create_agent() - 创建 LangChain agent",
+    "StateGraph - LangGraph 的图 API",
+    "LangSmith 可观测性 API - 跟踪和监控",
+    "LangSmith 评估 API - 数据集和实验",
+    "工具集成 - chat models、tools、retrievers、embeddings",
+    "中间件系统 - 自定义中间件和内置中间件",
+    "多代理模式 - subagents、handoffs、router、skills"
+  ]
+}
